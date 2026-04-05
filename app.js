@@ -1,35 +1,34 @@
-// ===== Sample Finds Data =====
-// Replace these with your real product finds!
+// ===== M Finds — Real Products Only =====
 const finds = [
   {
-    title: "Dervin Retro Rectangular Sunglasses for Women — UV400, Lightweight & Drop-Resistant",
+    title: "Dervin Retro Rectangular Sunglasses — Black, UV400 Protected",
     price: "₹350",
     originalPrice: "₹1,999",
     image: "https://m.media-amazon.com/images/I/51lpj-ngx3L._SX679_.jpg",
     source: "amazon",
     category: "fashion",
     link: "https://amzn.to/4skcjap",
-    description: "These Dervin retro rectangular sunglasses are made with high-quality PC material — lightweight, drop-resistant, and super durable. The integrated nose pad sits comfortably without pressing, so you can wear them all day. UV400 lenses protect your eyes from glare while keeping colours true and vision clear. Available in multiple shades to match any outfit. A great everyday accessory and an even better gift idea."
+    description: "Retro rectangular sunglasses with high-quality PC material — lightweight, drop-resistant, and durable. UV400 lenses protect from glare while keeping colours true. Comfortable one-piece nose pads for all-day wear."
   },
   {
-    title: "Dervin Retro Rectangular Sunglasses — White-Black, Kendall Jenner Inspired",
+    title: "Dervin Retro Rectangular Sunglasses — White-Black",
     price: "₹399",
     originalPrice: "₹1,999",
     image: "https://m.media-amazon.com/images/I/41N-B3QhsgL._SX679_.jpg",
     source: "amazon",
     category: "fashion",
     link: "https://amzn.to/41fAH28",
-    description: "Chic white-black frame with a Kendall Jenner-inspired rectangular design. UV400 protected, scratch-proof polycarbonate lenses. Lightweight at just 35g — perfect for driving, shopping, or vacation."
+    description: "Kendall Jenner-inspired white-black frame. UV400 protected, scratch-proof polycarbonate lenses. Lightweight at just 35g — perfect for driving, shopping, or vacation."
   },
   {
-    title: "Dervin Retro Rectangular Sunglasses — Brown, UV400 Protected",
+    title: "Dervin Retro Rectangular Sunglasses — Brown",
     price: "₹399",
     originalPrice: "₹1,999",
     image: "https://m.media-amazon.com/images/I/51tH85WK-XL._SX679_.jpg",
     source: "amazon",
     category: "fashion",
     link: "https://amzn.to/4sVnAiT",
-    description: "Warm brown tinted lenses with a retro rectangular frame. UV400 protection, scratch-proof polycarbonate lenses, and comfortable one-piece nose pads. Suits all face types — diamond, heart, oval, round, square."
+    description: "Warm brown tinted lenses with retro rectangular frame. UV400 protection, scratch-proof lenses, comfortable nose pads. Suits all face types."
   },
   {
     title: "Dervin Retro Rectangular Sunglasses — Leopard-Brown, Bestseller",
@@ -39,115 +38,57 @@ const finds = [
     source: "amazon",
     category: "fashion",
     link: "https://amzn.to/4seshTq",
-    description: "The bestselling leopard-brown variant — 200+ bought in past month. Retro rectangular frame with UV400 protection. Perfect for driving, shopping, and outdoor activities. Comes with a protective case."
+    description: "The bestselling leopard-brown variant — 200+ bought in past month. Retro rectangular frame with UV400 protection. Comes with a protective case."
   },
   {
-    title: "Minimalist 10% Niacinamide Face Serum for Acne Marks",
-    price: "₹349",
-    originalPrice: "₹599",
-    image: "https://placehold.co/400x300/FFE5D9/D4789B?text=🧴+Serum",
+    title: "Zebronics NS1000 Foldable Laptop Stand — 6 Adjustable Levels",
+    price: "₹229",
+    originalPrice: "₹1,399",
+    image: "https://m.media-amazon.com/images/I/51B4emQb6yL._SX679_.jpg",
+    source: "amazon",
+    category: "electronics",
+    link: "https://amzn.to/47I6KeL",
+    description: "Foldable laptop stand with 6 adjustable angles, anti-slip silicone pads, ergonomic design. Supports up to 5kg and 17-inch laptops. 4K+ bought in past month."
+  },
+  {
+    title: "Lakmé Forever Matte Liquid Lip Colour — Fuschia Chic",
+    price: "₹225",
+    originalPrice: "₹295",
+    image: "https://m.media-amazon.com/images/I/41eYW18UUNL._SX679_.jpg",
+    source: "amazon",
+    category: "makeup",
+    link: "https://amzn.to/4tsyCfd",
+    description: "Amazon's Choice liquid lipstick with a smooth matte finish. Long-lasting, lightweight formula that doesn't dry out your lips. 100+ bought in past month."
+  },
+  {
+    title: "Hyphen 18% Brightening + 20% Collagen Face Serum — 50ml",
+    price: "₹561",
+    originalPrice: "₹649",
+    image: "https://m.media-amazon.com/images/I/614M7aJAe8L._SX679_.jpg",
     source: "amazon",
     category: "skincare",
-    link: "#"
+    link: "https://amzn.to/4trdiql",
+    description: "Dual-phase serum with 11% Mandarin, 5% Niacinamide, 2% PGA & Bakuchiol. Brightens, hydrates, and boosts collagen. 4.4 stars, 10K+ bought in past month. Amazon's Choice."
   },
   {
-    title: "Maybelline Fit Me Matte Foundation - 128 Warm Nude",
-    price: "₹399",
-    originalPrice: "₹550",
-    image: "https://placehold.co/400x300/FCE4EC/FF3F6C?text=💄+Foundation",
-    source: "nykaa",
-    category: "makeup",
-    link: "#"
-  },
-  {
-    title: "MUJI Style Gel Pens - Pack of 12 Pastel Colors",
-    price: "₹199",
-    originalPrice: "₹450",
-    image: "https://placehold.co/400x300/E8F4FD/2874F0?text=✏️+Pens",
+    title: "Aqualogica Illuminate+ Protect & Hydrate Kit — SPF 50+ Sunscreen + Moisturizer",
+    price: "₹453",
+    originalPrice: "₹948",
+    image: "https://m.media-amazon.com/images/I/51u+Xa4dHFL._SX679_PIbundle-2,TopRight,0,0_AA679SH20_.jpg",
     source: "amazon",
-    category: "stationery",
-    link: "#"
+    category: "skincare",
+    link: "https://amzn.to/4ccqFnt",
+    description: "SPF 50+ PA++++ dewy sunscreen + hydra gel moisturizer combo. Wild Berries, Alpha Arbutin & Hyaluronic Acid. UVA/UVB + blue light protection with a lit-from-within glow. No white cast."
   },
   {
-    title: "Aesthetic LED Desk Lamp - Rechargeable, 3 Modes",
-    price: "₹599",
-    originalPrice: "₹1,299",
-    image: "https://placehold.co/400x300/C3EDC0/2D6A2E?text=🏡+Lamp",
-    source: "flipkart",
-    category: "home",
-    link: "#"
-  },
-  {
-    title: "Lakme 9to5 Primer + Matte Lip Color - Rosy Sunday",
-    price: "₹275",
+    title: "PLIX Pomegranate Youth Renewal Anti-Aging Body Lotion — RetiSTAR™",
+    price: "₹269",
     originalPrice: "₹500",
-    image: "https://placehold.co/400x300/FCE4EC/D4789B?text=💋+Lipstick",
-    source: "myntra",
-    category: "cosmetics",
-    link: "#"
-  },
-  {
-    title: "boAt Rockerz 450 Wireless Headphones - Luscious Black",
-    price: "₹1,099",
-    originalPrice: "₹2,990",
-    image: "https://placehold.co/400x300/2D2A32/FFFFFF?text=🎧+boAt",
-    source: "flipkart",
-    category: "electronics",
-    link: "#"
-  },
-  {
-    title: "Pigeon Favourite Outer Lid Pressure Cooker - 3L",
-    price: "₹749",
-    originalPrice: "₹1,395",
-    image: "https://placehold.co/400x300/F9D5A7/8B6914?text=🍳+Cooker",
+    image: "https://m.media-amazon.com/images/I/61AGj5eWA9L._SX679_.jpg",
     source: "amazon",
-    category: "kitchen",
-    link: "#"
-  },
-  {
-    title: "Atomic Habits by James Clear - Paperback",
-    price: "₹325",
-    originalPrice: "₹699",
-    image: "https://placehold.co/400x300/A8D8EA/1A5276?text=📚+Book",
-    source: "amazon",
-    category: "books",
-    link: "#"
-  },
-  {
-    title: "Kurtis Combo Pack of 3 - Cotton, Free Size",
-    price: "₹599",
-    originalPrice: "₹1,499",
-    image: "https://placehold.co/400x300/BA90C6/FFFFFF?text=👗+Kurtis",
-    source: "meesho",
-    category: "fashion",
-    link: "#"
-  },
-  {
-    title: "Mee Mee Soft Baby Wipes - Pack of 5 (360 wipes)",
-    price: "₹399",
-    originalPrice: "₹650",
-    image: "https://placehold.co/400x300/C3EDC0/2D6A2E?text=👶+Wipes",
-    source: "flipkart",
-    category: "baby",
-    link: "#"
-  },
-  {
-    title: "Boldfit Resistance Bands Set - 5 Levels",
-    price: "₹349",
-    originalPrice: "₹999",
-    image: "https://placehold.co/400x300/FFE5D9/D4789B?text=💪+Bands",
-    source: "amazon",
-    category: "fitness",
-    link: "#"
-  },
-  {
-    title: "Tata Sampann Chana Dal - 1kg, Unpolished",
-    price: "₹125",
-    originalPrice: "₹180",
-    image: "https://placehold.co/400x300/F9D5A7/8B6914?text=🥦+Dal",
-    source: "flipkart",
-    category: "grocery",
-    link: "#"
+    category: "skincare",
+    link: "https://amzn.to/4tsyGLZ",
+    description: "Lightweight anti-aging body lotion with stabilized retinol (RetiSTAR), Pomegranate Extract, Rosehip Oil & Shea Butter. Reduces fine lines, firms skin, and restores radiance. Dermatologically tested, PETA approved."
   }
 ];
 
@@ -188,11 +129,8 @@ function renderFinds(list) {
 
 // ===== Filter Logic =====
 function getFilteredFinds() {
-  const query = document.getElementById("searchInput").value.toLowerCase().trim();
   return finds.filter(item => {
-    const matchesCat = activeCategory === "all" || item.category === activeCategory;
-    const matchesSearch = !query || item.title.toLowerCase().includes(query) || item.category.includes(query) || item.source.includes(query);
-    return matchesCat && matchesSearch;
+    return activeCategory === "all" || item.category === activeCategory;
   });
 }
 
@@ -204,11 +142,6 @@ document.getElementById("categoryPills").addEventListener("click", (e) => {
   document.querySelectorAll(".pill").forEach(p => p.classList.remove("active"));
   pill.classList.add("active");
   activeCategory = pill.dataset.cat;
-  renderFinds(getFilteredFinds());
-});
-
-// ===== Search =====
-document.getElementById("searchInput").addEventListener("input", () => {
   renderFinds(getFilteredFinds());
 });
 
